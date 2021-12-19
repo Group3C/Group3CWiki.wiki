@@ -1,10 +1,10 @@
 # How to add people
 You can invite people from `Settings > Manage access` section: https://github.com/Group3C/blog/settings/access
-![https://github.com/Group3C/blog/blob/gh-pages/getting_started/images/access.png](access)
+![access](https://github.com/Group3C/blog/blob/gh-pages/getting_started/images/access.png?raw=true)
 
 # How to attach files
 You can add your files into the blog repository using git and reference them from a wiki page eg:
-`![https://github.com/Group3C/blog/blob/gh-pages/getting_started/images/access.png](access)`
+`![access](https://github.com/Group3C/blog/blob/gh-pages/getting_started/images/access.png?raw=true)`
 
 # How to manage versions
 Github saves the state of the wiki as a `revision`. Creating, deleting and updating pages generate a new `revision`.
