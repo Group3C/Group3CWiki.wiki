@@ -31,6 +31,7 @@ If you would like to join, just reply to this mail. From then on, you will be ho
 * Ask for some more information.
 * Delay your membership until you can make sure it does not conflict with your other obligations.
 * Just join the group.
+
 If you do not want to have anything to do with the group, I will remove your name from the group setup and no one will know that you were contacted. After the group is running, it will be time to think about whether and how the group might want to recruit new members. If the group does something interesting that goes public, recruitment may solve itself.
 
 Beyond that, time will tell.
