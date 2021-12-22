@@ -1,6 +1,8 @@
 # Group 3C
 
-Group 3C is an informal research research group mostly concerned with computer science and mathematics, however widely defined. 
+Group 3C is an informal research research group mostly concerned with computer science and mathematics, however widely defined. This wiki provides intra-group communication and records of our work. 
+
+Some instructions for how to use the wiki can be found at 
 
 ## The Initial Invitation
 
