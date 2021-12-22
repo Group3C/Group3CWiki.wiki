@@ -25,12 +25,12 @@ Now the disclaimer. I have spoken to three good friends about this already. Two 
 This message, however hard I tried to make personal, is really an email blast to the initial list. I have intentionally not made the list known to you now. You are free to talk about the group idea with anybody you like, but it seemed sensible to let everybody choose for themselves whether they wanted to join without having to disclose even so much as their identity to the group as a whole. There might be many reasons why the group is not for you.
 
 If you would like to join, just reply to this mail. From then on, you will be hooked into the communications setup, something like a message board you can visit if and when you like. If you have any questions about the group, just ask them and you will not be added until you give the go-ahead. Of course, anybody can drop out at any time. You have several options now:
-	•	Expunge this message and burn your computer.
-	•	Ignore this message.
-	•	Reply and ask that you be forgotten completely.
-	•	Ask for some more information.
-	•	Delay your membership until you can make sure it does not conflict with your other obligations.
-	•	Just join the group.
+* Expunge this message and burn your computer.
+* Ignore this message.
+* Reply and ask that you be forgotten completely.
+* Ask for some more information.
+* Delay your membership until you can make sure it does not conflict with your other obligations.
+* Just join the group.
 If you do not want to have anything to do with the group, I will remove your name from the group setup and no one will know that you were contacted. After the group is running, it will be time to think about whether and how the group might want to recruit new members. If the group does something interesting that goes public, recruitment may solve itself.
 
 Beyond that, time will tell.
