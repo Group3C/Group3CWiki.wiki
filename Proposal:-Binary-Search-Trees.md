@@ -26,12 +26,18 @@ Binary trees are interesting when they have to support these operations and prop
 * Lookup.
 * Very large sizes.
 
-BSTs promise *O(log n)* insertion, deletion, and lookup times. This is not remotely as good as the *O(1) = constant* time lookup time that well-constructed, sparsely populated hash tables provide. However, hash tables have problems with two things:
+BSTs promise 
+<img src="https://render.githubusercontent.com/render/math?math=\mathcal{O}(\log{} n)">
+insertion, deletion, and lookup times. This is not remotely as good as the 
+<img src="https://render.githubusercontent.com/render/math?math=\mathcal{O}(1)">
+= constant time lookup time that well-constructed, sparsely populated hash tables provide. However, hash tables have problems with two things:
 
 * Deletion.
 * Arbitrarily large growth.
 
-In particular, if the hash table becomes crowded, performance can drop to *O(n)*, much worse than the BST. There are solutions, but nothing remotely as easy to code as a naïve BST. So I generally reach for the BST unless there is some compelling reason to use a hash or some other data structure. I almost always use a BST when I do not know how the problem might scale.
+In particular, if the hash table becomes crowded, performance can drop to 
+<img src="https://render.githubusercontent.com/render/math?math=\mathcal{O}(n)">,
+much worse than the BST. There are solutions, but nothing remotely as easy to code as a naïve BST. So I generally reach for the BST unless there is some compelling reason to use a hash or some other data structure. I almost always use a BST when I do not know how the problem might scale.
 
 It is generally pretty easy to prove that a BST implementation is correct.
 
