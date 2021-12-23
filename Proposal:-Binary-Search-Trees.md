@@ -80,3 +80,28 @@ The trees project also suggests work in some other areas that I think are intere
 
 * Investigation of documentation techniques, particularly for newly created code. This leads to methods of literate programming. 
 
+# Comments
+
+Initial comments on the binary search tree proposal (original posted on the Discord proposals channel)
+
+## Eugene 2 Dec 2021
+
+The Trees project may necessarily induce a project on generating non-trivial test data sets of different distributions and shapes. Do we need to consider time factor (input rate, inter-arrival time distributions as studied by queuing theory, etc.)?
+
+## Charles 2 Dec 2021
+
+I would want to isolate the data structure/algorithm research from the underlying system support. So data set generation is important. A data set here would be a distribution of inputs and associated operations, as in 
+
+* `insert 1, insert 7, lookup 1, delete 1, insert 1, insert 5, lookup 3` (yes, not in yet, failing lookups are part of the processe), ...
+
+I would also like to isolate away underlying performance of things like storage allocation, system input and output, caching, threads, ... Treat the tests as if they were being done on an imaginary machine with infinite registers, single-cycle instructions, infinite memory, and so on. Even the key comparison time should be isolated away — although not the key comparison count.
+
+What you are suggesting about "real world" issues is also interesting but less general. Also, harder to do. So baby (or maybe, toddler) steps first.
+
+## Eugene 2 Dec 2021
+
+Understood. My point was still (hopefully) within 'pure' CS realm. As the proposal stated, the eventual transient tree shapes (and consequent efficiency of re-balancing) would to some extent be a function of input data shape. So it may still be worth some thought, I think. The least, these 'data set programs' should be auto-generated using some simple [randomizing] logic over (OpCode x Value) set. The ideal goal of efficient test data generation would be finding 'worst case' tree shapes.
+
+## Charles 2 Dec 2021
+
+Ah: That's exactly right. I was confused by "time factor (input rate, inter-arrival time distributions as studied by queuing theory, etc.)" because the input sequence involves only ordinal time, not cardinal time (fancy words for saying "comes from a vector", not "at random moments on a time clock").  You are exactly right about tree shapes and the (sub-)research into what input distribution generates what output distribution is interesting as is the amount of work necessary put explicitly into the rebalancing exercises. And RBSTs have another tweak. They have a knob to turn to control the rebalancing rate. Another bit of sub-resesarch.
