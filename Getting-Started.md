@@ -11,3 +11,11 @@ Github saves the state of the wiki as a `revision`. Creating, deleting and updat
 Each `revision` in this wiki gets its own git commit and is added to the [history](https://github.com/Group3C/blog/wiki/Home/_history)
 
 You can compare revisions to get a [diff](https://github.com/Group3C/blog/wiki/Home/_compare/c106c3411729605aad18713c543b4af49e08379f...20fc36358b31e7bbdb343af7aa309dc68401c82e)
+
+# How to insert LaTeX math
+
+Try this:
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
+The source code for this insertion was
+`<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">`
