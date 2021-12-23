@@ -4,5 +4,5 @@ This wiki chapter provides introductory materials for Group 3C and some how-to a
 
 ## Sections
 
-* Group Invitation
-* Getting Started
+* [The original Group 3C invitation](https://github.com/Group3C/blog/wiki/Group-3C-Original-Invitation)
+* [Getting started](https://github.com/Group3C/blog/wiki/Getting-Started)
