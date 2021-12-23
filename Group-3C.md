@@ -2,6 +2,10 @@ Group 3C is an informal research research group mostly concerned with computer s
 
 Some instructions for how to use the wiki can be found at [the starting introductions page.](https://github.com/Group3C/blog/wiki/Getting-Started)
 
+# Wiki Structure
+
+The wiki starts out structured like a book with chapters, sections, and so on. Presumably, each chapter is a main functional aspect of the group. This notion implies that the wiki is tree-structure with cross-reference links where appropriate. The main table of contents resides here.
+
 # The Initial Invitation
 
 This is the invitation to the group written by Charles Wetherell
