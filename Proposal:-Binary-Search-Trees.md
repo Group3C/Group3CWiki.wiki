@@ -51,6 +51,8 @@ When I chose RBSTs, I mostly did it out of curiosity although the somewhat simpl
 
 Even though the RBST author made arguments for why the method was superior, how could I be sure and, in particular, how could I know what was best for the particular application? Or for some other application?
 
+## The Project
+
 And that brings me to the project: how can the performance of these similar BST algorithms be compared?
 
 There are some obvious questions:
@@ -65,6 +67,8 @@ There are some obvious questions:
 I have some ideas about how to start this project. The end of it, however, is not so clear. For example, how many different input distributions should be studied? How big should the inputs and the trees be? How will the results be displayed and interpreted? And on and on.
 
 The ACM *Journal of Experimental Algorithms* presumably is interested in questions like I have. I have never seen a comparative analysis like I am proposing that I thought was both clear and complete. Also, this project seems to have both interesting research and tutorial aspects and I always like those.
+
+## Further Questions
 
 This project suggests a wider scope of projects. I think of it as *Consumer Reports* for algorithms and data structures. The critical aspect of a *Consumer Report* article is that it has predetermined protocols for good experiments and analysis. The BST project would be the starting point for the development of those protocols.
 
