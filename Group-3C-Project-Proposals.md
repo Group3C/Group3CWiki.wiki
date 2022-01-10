@@ -4,3 +4,4 @@ When a project begins in earnest, presumably a new wiki chapter will be created 
 * [Binary Search Trees](https://github.com/Group3C/blog/wiki/Proposal:-Binary-Search-Trees)
 * [Golf](https://github.com/Group3C/blog/wiki/Project:-Golf)
 * [Text Rectangles, Text Utilities, And Reports](https://github.com/Group3C/Group3CWiki/wiki/Proposal:-Text-Rectangles,-Text-Utilities,-And-Reports)
+* [Neptuno is an "environment as code" framework](https://github.com/Group3C/Group3CWiki/wiki/Neptuno:-Development-environment-as-code)
