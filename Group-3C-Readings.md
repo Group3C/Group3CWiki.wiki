@@ -6,4 +6,5 @@ Files can be stored in the [Group 3C wiki repository](https://github.com/Group3C
 
 # Sections
 
-[Artificial Intelligence And Machine Learning](https://github.com/Group3C/Group3CWiki/wiki/Readings-And-Literature:-Artificial-Intelligence-And-Machine-Learning)
+* [Artificial Intelligence And Machine Learning](https://github.com/Group3C/Group3CWiki/wiki/Readings-And-Literature:-Artificial-Intelligence-And-Machine-Learning)
+* [Compilers, Grammars, Parsers](https://github.com/Group3C/Group3CWiki/wiki/Readings:-Compilers,-Grammars,-Parsers)
