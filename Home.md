@@ -10,4 +10,4 @@ The wiki starts out structured like a book with chapters, sections, and so on. P
 
 * [Group 3C Introductory Material](https://github.com/Group3C/blog/wiki/Group-3C-Introductory-Material)
 * [Group 3C Project Proposals](https://github.com/Group3C/blog/wiki/Group-3C-Project-Proposals)
-* [Group 3C Readings And Literature](https://github.com/Group3C/Group3CWiki/wiki/Group-3C-Readings)
+* [Group 3C Readings](https://github.com/Group3C/Group3CWiki/wiki/Group-3C-Readings)
