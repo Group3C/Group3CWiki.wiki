@@ -3,3 +3,7 @@ It contains materials which the members find interesting: papers, notes, links a
 Materials are broken into rough subject areas but there is always a catchall section for material either not classified yet or which simply doesn't fit into any obvious category.
 
 Files can be stored in the Group 3C wiki repository.
+
+# Sections
+
+[Artificial Intelligence And Machine Learning](https://github.com/Group3C/Group3CWiki/wiki/Readings-And-Literature:-Artificial-Intelligence-And-Machine-Learning)
