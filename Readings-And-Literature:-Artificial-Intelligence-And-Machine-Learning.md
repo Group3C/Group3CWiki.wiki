@@ -1,0 +1,1 @@
+This [Readings section](https://github.com/Group3C/Group3CWiki/wiki/Group-3C-Readings-And-Literature) contains materials on machine learning, artificial intelligence, and similar topics.
