@@ -10,4 +10,6 @@ Of particular interest are
 
 # Grammars And Theory
 
+* Eugene contributed a [link on grammar inference](https://www.researchgate.net/publication/224087829_Grammar_inference_algorithms_and_applications_in_software_engineering) for DSLs (_domain specific languages_). The paper is Grammar _Inference Algorithms and Applications in Software Engineering_.
+
 # Parsing And Theory
